@@ -24,4 +24,4 @@ Most client code is private. Happy to walk through architecture and decisions on
 
 #### Contact
 
-[Portfolio](https://wiryawonggo.huatalkcenter.com) · [LinkedIn](https://www.linkedin.com/in/wirya-wonggo) · wonggowirya@gmail.com · open to freelance and remote work
+[Portfolio](https://wiryawonggo.com) · [LinkedIn](https://www.linkedin.com/in/wirya-wonggo) · wonggowirya@gmail.com · open to freelance and remote work
